@@ -168,8 +168,8 @@
     var btns = global.document.querySelectorAll('[data-yh-lang-toggle]');
     Array.prototype.forEach.call(btns, function (b) {
       b.textContent = isEn() ? '中文' : 'EN';
-      b.setAttribute('aria-label', isEn() ? 'Switch to Chinese' : 'Switch to English');
-      b.setAttribute('title', isEn() ? 'Switch to Chinese' : 'Switch to English');
+      b.setAttribute('aria-label', isEn() ? '切换到中文' : '切换到英文');
+      b.setAttribute('title', isEn() ? '切换到中文' : '切换到英文');
     });
   }
 

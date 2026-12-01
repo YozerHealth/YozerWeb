@@ -9,8 +9,9 @@
 <link rel="icon" type="image/png" href="assets/app-icon.png">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/i18n-dict.js"></script>
+<script src="assets/i18n-dict-structure.js"></script>
 <script src="assets/i18n-dict-mentalaid.js"></script>
-<script src="assets/i18n.js"></script>
+<script src="assets/i18n.js?v=2"></script>
 <style>
   /* 呼吸锚动画（仅本页） */
   .breath-wrap { display:flex; align-items:center; justify-content:center; flex:1; width:100%; position:relative; }
@@ -49,6 +50,9 @@
 <meta name="twitter:image" content="https://yozer.cn/assets/app-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://yozer.cn/#website", "url": "https://yozer.cn/", "name": "悦泽心理 Yozer", "inLanguage": ["zh-CN", "en"], "publisher": {"@type": "Organization", "name": "悦泽心理 Yozer", "url": "https://yozer.cn/"}}, {"@type": "SoftwareApplication", "name": "YozerMentalAID", "operatingSystem": "Android", "softwareVersion": "1.1.3", "downloadUrl": "https://github.com/YozerHealth/YozerWeb/releases", "author": {"@type": "Organization", "name": "悦泽心理 Yozer"}}, {"@type": "SoftwareApplication", "@id": "https://yozer.cn/mentalaid.html#webpage", "url": "https://yozer.cn/mentalaid.html", "name": "悦泽心情急救 YozerMentalAID · 10 秒可用的情绪急救 App", "description": "悦泽心情急救 YozerMentalAID：无需注册、不联网、不留记录的情绪急救工具，打开即用的呼吸锚与 10 秒平静练习，帮青少年与家长在情绪风暴中稳住自己。Android 下载。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://yozer.cn/#website"}, "image": "https://yozer.cn/assets/app-icon.png", "applicationCategory": "HealthApplication", "operatingSystem": "Android 8.0+", "softwareVersion": "1.1.3", "downloadUrl": "https://github.com/YozerHealth/YozerWeb/releases", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}]}</script>
 <!-- SEO-META-END -->
+<!-- BREADCRUMB-LD-BEGIN -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://yozer.cn/index.html"}, {"@type": "ListItem", "position": 2, "name": "悦泽心理咨询", "item": "https://yozer.cn/psychology-hub.html"}, {"@type": "ListItem", "position": 3, "name": "悦泽心情急救", "item": "https://yozer.cn/mentalaid.html"}]}</script>
+<!-- BREADCRUMB-LD-END -->
 </head>
 <body>
 
@@ -59,16 +63,7 @@
       <img class="brand-mark" src="assets/logo-mark.png" alt="">
       <span class="brand-text"><b>悦泽心情急救</b><small>YozerMentalAID</small></span>
     </a>
-    <nav class="nav-links" aria-label="主导航">
-      <a href="index.html">首页</a>
-      <a href="#why">出发点</a>
-      <a href="#start">快速开始</a>
-      <a href="#features">功能</a>
-      <a href="#games">小游戏</a>
-      <a href="#privacy">隐私</a>
-      <a href="#about">关于</a>
-      <a href="#download">下载</a>
-    </nav>
+    <nav class="nav-links" aria-label="主导航"><a href="parenting-hub.html">悦泽育儿</a><a href="psychology-hub.html">悦泽心理咨询</a><a href="family-health-hub.html">悦泽家庭健康</a><a href="brand.html">品牌介绍</a></nav>
     <div class="nav-actions">
       <button class="icon-btn" id="themeToggle" type="button" title="切换深浅主题" aria-label="切换深浅主题">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
@@ -80,6 +75,7 @@
     </div>
   </div>
 </header>
+<nav class="crumb" aria-label="面包屑"><a href="index.html">首页</a><span class="crumb-sep">/</span><a href="psychology-hub.html">悦泽心理咨询</a><span class="crumb-sep">/</span><span>悦泽心情急救</span></nav>
 
 <main>
 <!-- ==================== Hero ==================== -->
@@ -423,22 +419,7 @@
       <p>一个不联网、不留痕、不催促的情绪急救工具；打开就有呼吸，关掉就回到初始。</p>
     </div>
     <div class="footer-col">
-      <h4>快速导航</h4><a href="index.html">首页</a><a href="apps.html">手机应用</a><a href="ebooks.html">电子书</a><a href="concerns.html">儿童心理常见问题</a><a href="brand.html">品牌和理念介绍</a><a href="#why">出发点</a><a href="#start">快速开始</a><a href="#features">功能</a><a href="#games">小游戏</a><a href="#privacy">隐私</a><a href="#download">下载安装</a>
-    </div>
-    <div class="footer-col">
-      <h4>Yozer 全家应用</h4><a href="mentalbook.html">悦泽心理绘本</a><a href="yozerhealth.html">悦泽健康</a><a href="psychometric.html">悦泽量表</a><a href="parenting.html">育儿手册</a>
-    <a href="mentalgrowth.html">悦泽心理成长</a><a href="yozerbook.html">悦泽图书</a></div>
-    <div class="footer-col">
-      <h4>问题反馈</h4>
-      <span>问题反馈微信：YozerHealth</span>
-      <span>问题反馈邮箱：YozerHealth@163.com</span>
-      <span>当前版本：V1.1.3</span>
-    </div>
-  </div>
-  <div class="wrap footer-bottom">
-    <span>© 2026 Yozer 悦泽心理</span>
-    <span class="disclaimer">自助稳定工具，不提供诊断、治疗或危机干预服务</span>
-  </div>
+      <h4>快速导航</h4><a href="index.html">首页</a><a href="parenting-hub.html">悦泽育儿</a><a href="psychology-hub.html">悦泽心理咨询</a><a href="family-health-hub.html">悦泽家庭健康</a><a href="brand.html">品牌介绍</a>
 </footer>
 
 <script src="assets/site.js"></script>
