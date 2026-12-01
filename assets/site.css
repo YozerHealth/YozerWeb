@@ -972,3 +972,47 @@ html[lang="en"] .en-name{display:none}
 .card-notes .card-note-body h4{line-height:1.4}
 .card-notes .card-note-body ol{line-height:1.65}
 .card-notes .card-note-body p{line-height:1.6}
+
+/* PARENTING-CARDS-NOTES-CSS — 文字版移出 overflow:hidden 的轮播轨道，独立独占一行 */
+.card-notes{margin-top:10px;line-height:1.5}
+.card-notes .card-note{margin-top:0;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--surface-2)}
+.card-notes .card-note[hidden]{display:none}
+.card-notes .card-note summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;padding:2px 0}
+.card-notes .card-note summary::-webkit-details-marker{display:none}
+.card-notes .card-note summary::after{content:"+";font-size:16px;color:var(--accent);flex:none}
+.card-notes .card-note[open] summary::after{content:"\2212"}
+.card-notes .card-note-body{line-height:1.5}
+.card-notes .card-note-body h4{line-height:1.4}
+.card-notes .card-note-body ol{line-height:1.65}
+.card-notes .card-note-body p{line-height:1.6}
+
+/* PARENTING-CARDS-NOTES-CSS — 文字版移出 overflow:hidden 的轮播轨道，独立独占一行 */
+.card-notes{margin-top:10px;line-height:1.5}
+.card-notes .card-note{margin-top:0;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--surface-2)}
+.card-notes .card-note[hidden]{display:none}
+.card-notes .card-note summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;padding:2px 0}
+.card-notes .card-note summary::-webkit-details-marker{display:none}
+.card-notes .card-note summary::after{content:"+";font-size:16px;color:var(--accent);flex:none}
+.card-notes .card-note[open] summary::after{content:"\2212"}
+.card-notes .card-note-body{line-height:1.5}
+.card-notes .card-note-body h4{line-height:1.4}
+.card-notes .card-note-body ol{line-height:1.65}
+.card-notes .card-note-body p{line-height:1.6}
+
+/* PARENTING-CARDS-NOTES-CSS — 文字版移出 overflow:hidden 的轮播轨道，独立独占一行 */
+.card-notes{margin-top:10px;line-height:1.5}
+.card-notes .card-note{margin-top:0;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--surface-2)}
+.card-notes .card-note[hidden]{display:none}
+.card-notes .card-note summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;padding:2px 0}
+.card-notes .card-note summary::-webkit-details-marker{display:none}
+.card-notes .card-note summary::after{content:"+";font-size:16px;color:var(--accent);flex:none}
+.card-notes .card-note[open] summary::after{content:"\2212"}
+.card-notes .card-note-body{line-height:1.5}
+.card-notes .card-note-body h4{line-height:1.4}
+.card-notes .card-note-body ol{line-height:1.65}
+.card-notes .card-note-body p{line-height:1.6}
+
+/* PARENTING-CARDS-META-CSS — 卡片文字版的分类标签与适读年龄 */
+.card-notes .card-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.card-notes .meta-chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink2);font-size:12px;line-height:1.6}
+.card-notes .meta-chip b{color:var(--accent);font-weight:700}
