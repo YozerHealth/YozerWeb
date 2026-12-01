@@ -344,6 +344,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yozer.cn/teacher.html?lang=en"/>
   </url>
   <url>
+    <loc>https://yozer.cn/terms.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yozer.cn/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yozer.cn/terms.html?lang=en"/>
+  </url>
+  <url>
     <loc>https://yozer.cn/transition.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

@@ -59,9 +59,9 @@
       release: {
         key: 'release',
         file: 'YozerHealth-v1.0.0-release-arm64.apk',
-        size: 26402629,
+        size: 26419013,
         updatedAt: '2026-11-09T18:39:54.000Z',
-        sha256: 'A62C8464D85BCBEAFAEC30B0E4096A4893645818DDE3CEA14A2969E8F6D78725',
+        sha256: 'D016C673E2CEBDE35BAC9B9D26E59C7F66DE967C5CDFA84F411C14B4BC2E110B',
         available: true
       },
       debug: {
@@ -168,27 +168,24 @@
 (function () {
   var boxes = document.querySelectorAll('[data-carousel]');
   if (!boxes.length) return;
-  var INTERVAL = 5000;
   var SLIDE_MS = 420;
+  var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   Array.prototype.forEach.call(boxes, function (box) {
     var track = box.querySelector('[data-carousel-track]');
     var slides = track ? track.querySelectorAll('.carousel-slide') : null;
     if (!slides || slides.length < 2) return;
     var count = slides.length;
     var idx = 0;
-    var timer = null;
     var busy = false;
-    var indicator = (box.closest('.card-group') || box).querySelector('[data-carousel-indicator]');
+    var group = box.closest('.card-group') || box;
+    var indicator = group.querySelector('[data-carousel-indicator]');
+    var notes = group.querySelectorAll('[data-card-note]');
     function pad(n) { return (n < 10 ? '0' : '') + n; }
-    function render(dir) {
+    function setState() {
       for (var i = 0; i < count; i++) {
         var slide = slides[i];
         if (i === idx) {
           slide.classList.remove('slide-from-left', 'slide-from-right', 'slide-out-left', 'slide-out-right');
-          if (dir) {
-            void slide.offsetWidth;
-            slide.classList.add(dir > 0 ? 'slide-from-right' : 'slide-from-left');
-          }
           slide.classList.add('is-active');
           slide.removeAttribute('hidden');
           slide.setAttribute('aria-hidden', 'false');
@@ -198,6 +195,10 @@
           slide.setAttribute('aria-hidden', 'true');
         }
       }
+      for (var n = 0; n < notes.length; n++) {
+        if (n === idx) notes[n].removeAttribute('hidden');
+        else notes[n].setAttribute('hidden', '');
+      }
       if (indicator) indicator.textContent = pad(idx + 1) + ' / ' + pad(count);
     }
     function go(step) {
@@ -205,6 +206,16 @@
       var current = slides[idx];
       var nextIdx = (idx + step + count) % count;
       var next = slides[nextIdx];
+      function finish() {
+        current.classList.remove('is-active', 'slide-out-left', 'slide-out-right');
+        current.setAttribute('hidden', '');
+        current.setAttribute('aria-hidden', 'true');
+        next.classList.remove('slide-from-left', 'slide-from-right');
+        idx = nextIdx;
+        setState();
+        busy = false;
+      }
+      if (reduceMotion) { finish(); return; }
       busy = true;
       current.classList.remove('slide-from-left', 'slide-from-right', 'slide-out-left', 'slide-out-right');
       next.classList.remove('slide-from-left', 'slide-from-right', 'slide-out-left', 'slide-out-right');
@@ -215,32 +226,43 @@
       next.classList.add('is-active', step > 0 ? 'slide-from-right' : 'slide-from-left');
       next.setAttribute('aria-hidden', 'false');
       if (indicator) indicator.textContent = pad(nextIdx + 1) + ' / ' + pad(count);
-      window.setTimeout(function () {
-        current.classList.remove('is-active', 'slide-out-left', 'slide-out-right');
-        current.setAttribute('hidden', '');
-        current.setAttribute('aria-hidden', 'true');
-        next.classList.remove('slide-from-left', 'slide-from-right');
-        idx = nextIdx;
-        busy = false;
-      }, SLIDE_MS);
+      window.setTimeout(finish, SLIDE_MS);
     }
-    function start() {
-      if (timer) return;
-      timer = setInterval(function () { go(1); }, INTERVAL);
-    }
-    function stop() { if (timer) { clearInterval(timer); timer = null; } }
-    function manual(step) { go(step); stop(); start(); }
     var prev = box.querySelector('[data-carousel-prev]');
-    var next = box.querySelector('[data-carousel-next]');
-    if (prev) prev.addEventListener('click', function () { manual(-1); });
-    if (next) next.addEventListener('click', function () { manual(1); });
+    var nextBtn = box.querySelector('[data-carousel-next]');
+    if (prev) prev.addEventListener('click', function () { go(-1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { go(1); });
     if (track) track.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') { e.preventDefault(); manual(-1); }
-      if (e.key === 'ArrowRight') { e.preventDefault(); manual(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
     });
-    render(0);
-    start();
+    setState();
   });
+  var dialog = document.querySelector('[data-card-dialog]');
+  if (!dialog) return;
+  function closeDialog() {
+    if (typeof dialog.close === 'function') dialog.close();
+    else dialog.removeAttribute('open');
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('[data-card-zoom]');
+    if (!btn) return;
+    var src = btn.getAttribute('data-card-zoom');
+    var img = btn.querySelector('img');
+    var full = dialog.querySelector('[data-card-full]');
+    var caption = dialog.querySelector('[data-card-caption]');
+    var save = dialog.querySelector('[data-card-save]');
+    if (full) full.src = src;
+    if (caption) caption.textContent = img ? img.alt : '';
+    if (save) { save.href = src; save.setAttribute('download', src.split('/').pop()); }
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else dialog.setAttribute('open', '');
+  });
+  var closeBtn = dialog.querySelector('[data-card-close]');
+  if (closeBtn) closeBtn.addEventListener('click', closeDialog);
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) closeDialog(); });
+  var printBtn = dialog.querySelector('[data-card-print]');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
 })();
 /* PARENTING-CARDS-JS-END */
 

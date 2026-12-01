@@ -1,0 +1,27 @@
+/* Terms of Use 专属中英字典：按中文原文查表，由 i18n.js 合并使用。 */
+window.YH_DICT = window.YH_DICT || {};
+Object.assign(window.YH_DICT, {
+  "悦泽心理用户协议": "Yozer Psychology Terms of Use",
+  "生效日期：2026 年 12 月 1 日 · 适用于本站及悦泽心理旗下应用": "Effective December 1, 2026 · Applies to this site and all Yozer apps",
+  "使用本站或下载、安装悦泽心理旗下应用，即表示您已阅读并同意本协议。若您不同意，请停止使用。": "By using this site or downloading and installing any Yozer app, you confirm that you have read and agreed to these Terms. If you do not agree, please stop using them.",
+  "一、服务范围": "1. Scope of service",
+  "本站为静态信息展示站，提供产品介绍、内容试读与安装包下载引导。悦泽心理旗下应用包括悦泽健康、悦泽心理绘本、悦泽图书、悦泽量表、悦泽心情急救与悦泽心理成长，均为端侧优先、离线可用的工具。": "This site is a static information site offering product information, content previews and download guidance. Yozer apps include YozerHealth, YozerMentalBook, YozerBook, YozerPsychoMetric, YozerMentalAID and YozerMentalGrowth, all on-device first and usable offline.",
+  "二、网站不采集数据": "2. No data collection on this site",
+  "本站不设置账号体系，不使用统计、广告或第三方追踪脚本，不收集访问者的姓名、手机号、设备标识、浏览记录或下载行为。下载链接为静态文件地址，服务器不记录您的个人信息。": "This site has no account system, analytics, advertising or third-party tracking scripts, and does not collect names, phone numbers, device identifiers, browsing history or download behavior. Downloads are static file links and the server does not record personal information.",
+  "三、儿童使用": "3. Children’s use",
+  "面向 3—12 岁儿童的内容与应用（尤其悦泽心理绘本）应由监护人陪同使用。我们不以儿童本人为对象收集个人信息，不设儿童账号，不提供面向儿童的社交或公开分享功能。监护人应妥善保管设备与解锁方式，避免儿童自行安装或购买。": "Content and apps for children aged 3-12 (especially YozerMentalBook) should be used with a guardian. We do not collect personal information directly from children, do not offer child accounts, and do not provide social or public sharing features for children. Guardians should keep devices and unlock methods secure to prevent children from installing or purchasing on their own.",
+  "四、用户义务": "4. User obligations",
+  "请从本站或官方渠道获取安装包，并通过页面提供的 SHA-256 校验文件完整性。您应自行备份重要数据；升级前建议导出备份。不得利用本站内容或应用从事违法、侵害他人权益或破坏系统安全的活动。": "Obtain installers from this site or official channels and verify file integrity with the SHA-256 provided. Back up important data yourself and export a backup before upgrading. Do not use this site or the apps for unlawful activity, infringement of others’ rights, or compromising system security.",
+  "五、知识产权": "5. Intellectual property",
+  "本站文字、图片、 ebook 试读内容与应用的界面、图形、音频及资源包版权归悦泽心理或相关权利人所有。未经书面许可，不得复制、传播、反编译或用于商业用途。": "All text, images, ebook previews on this site and the interfaces, graphics, audio and resource packs of the apps are owned by Yozer Psychology or the relevant rights holders. No copying, distribution, reverse engineering or commercial use is permitted without written permission.",
+  "六、免责声明": "6. Disclaimer",
+  "本站与应用内容仅供心理教育、家庭支持与个人健康管理参考，不构成医疗诊断、治疗或危机干预。如遇紧急危险请立即拨打 110 / 120，或联系 12356 心理援助热线。": "Content on this site and in the apps is for psychoeducation, family support and personal health management reference only; it is not medical diagnosis, treatment or crisis intervention. In an emergency call 110 / 120 or contact the 12356 psychological assistance hotline.",
+  "七、协议更新": "7. Updates to these Terms",
+  "我们可能因产品或法规变化更新本协议，更新后的版本会在本站公布并标注生效日期。继续使用即视为接受更新后的协议。": "We may update these Terms due to product or regulatory changes. Updated versions will be published on this site with an effective date. Continued use constitutes acceptance of the updated Terms.",
+  "八、联系我们": "8. Contact",
+  "问题反馈微信：YozerHealth；问题反馈邮箱：YozerHealth@163.com。隐私相关问题请参阅": "Feedback WeChat: YozerHealth; feedback email: YozerHealth@163.com. For privacy questions, please see the ",
+  "隐私政策": "Privacy Policy",
+  "← 返回首页": "← Back to Home",
+  "本站文字、图片、ebook 试读内容与应用的界面、图形、音频及资源包版权归悦泽心理或相关权利人所有。未经书面许可，不得复制、传播、反编译或用于商业用途。": "All text, images, ebook previews on this site and the interfaces, graphics, audio and resource packs of the apps are owned by Yozer Psychology or the relevant rights holders. No copying, distribution, reverse engineering or commercial use is permitted without written permission.",
+  "问题反馈微信：YozerHealth；问题反馈邮箱：YozerHealth@163.com。隐私相关问题请参阅隐私政策。": "Feedback WeChat: YozerHealth; feedback email: YozerHealth@163.com. For privacy questions, please see the Privacy Policy.",
+});
