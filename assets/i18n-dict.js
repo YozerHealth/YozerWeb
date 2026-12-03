@@ -254,5 +254,8 @@
    "悦泽心理支持 · 量表使用方法、自测工具、电子书与 FAQ": "Yozer Psychology Support · Scale Guide, Self-help, Ebooks & FAQ",
   "悦泽心理支持提供按个人状态选择量表的五步使用方法、46 个量表速查、自测工具、9 本心理电子书与 16 个常见心理问题指南。": "Yozer Psychology Support offers a step-by-step scale guide with 46 screening scales, self-help apps, 9 ebooks and 16 child and teen psychology FAQs.",
   "悦泽心理支持,心理量表使用方法,按状态选量表,PHQ-9,GAD-7,自测工具,心理书库,常见心理问题": "Yozer psychology, how to use psychological scales, choose a scale by state, PHQ-9, GAD-7, self-help tools, psychology ebooks, FAQ",
+   "在线评测 · 悦泽量表 46 个心理量表在线自测": "Online Assessment · 46 Yozer Psychological Scales",
+  "悦泽量表在线评测：46 个心理量表、1047 道题，按个人状态选量表，浏览器本地作答即时出结果；需要私密与长期保存可下载 App。": "Yozer online assessment: 46 psychological scales and 1,047 items. Choose by state, answer locally and get instant results; download the app for privacy and long-term storage.",
+  "在线评测,心理量表在线测试,PHQ-9在线测试,GAD-7在线测试,悦泽量表,本地测评": "online psychological assessment, online mental health test, PHQ-9 online, GAD-7 online, Yozer scales, local assessment",
  };
 });

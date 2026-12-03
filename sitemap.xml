@@ -29,6 +29,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yozer.cn/angry.html?lang=en"/>
   </url>
   <url>
+    <loc>https://yozer.cn/assessment.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yozer.cn/assessment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yozer.cn/assessment.html?lang=en"/>
+  </url>
+  <url>
     <loc>https://yozer.cn/brand.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

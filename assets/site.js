@@ -120,6 +120,30 @@
     });
   });
 
+  /* ---------- 复制微信号（私域引流） ---------- */
+  document.querySelectorAll('[data-copy-wechat]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var box = btn.closest('[data-pd-cta]') || btn.closest('.contact-card') || document;
+      var el = box.querySelector('[data-wechat-id]');
+      var text = el ? el.textContent.trim() : '';
+      if (!text) return;
+      var done = function () { toast(t('微信号已复制')); };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) { toast(t('复制失败，请手动选择')); }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else fallback();
+    });
+  });
+
   /* ---------- 下载按钮反馈 ---------- */
   document.querySelectorAll('[data-dl]').forEach(function (a) {
     a.addEventListener('click', function () {
