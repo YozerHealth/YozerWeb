@@ -248,5 +248,11 @@
   "用户协议 · 悦泽心理": "Terms of Use · Yozer Psychology",
   "悦泽心理用户协议：本站仅作信息展示且不采集访问数据；应用端侧优先、隐私优先，儿童使用须由监护人陪同。": "Yozer Psychology Terms of Use: this site is informational and collects no visitor data; apps are on-device first and children should use them with a guardian.",
   "悦泽心理用户协议,服务协议,本站不采集数据,儿童使用,免责声明": "Yozer Psychology terms of use, service agreement, no data collection, children's use, disclaimer",
+   "悦泽心理咨询 · 量表使用方法、自测工具、电子书与 FAQ": "Yozer Psychology Support · Scale Guide, Self-help, Ebooks & FAQ",
+  "悦泽心理咨询提供按个人状态选择量表的五步使用方法、46 个量表速查、自测工具、9 本心理电子书与 16 个常见心理问题指南。": "Yozer Psychology Support offers a step-by-step scale guide with 46 screening scales, self-help apps, 9 ebooks and 16 child and teen psychology FAQs.",
+  "悦泽心理咨询,心理量表使用方法,按状态选量表,PHQ-9,GAD-7,自测工具,心理书库,常见心理问题": "Yozer psychology, how to use psychological scales, choose a scale by state, PHQ-9, GAD-7, self-help tools, psychology ebooks, FAQ",
+   "悦泽心理支持 · 量表使用方法、自测工具、电子书与 FAQ": "Yozer Psychology Support · Scale Guide, Self-help, Ebooks & FAQ",
+  "悦泽心理支持提供按个人状态选择量表的五步使用方法、46 个量表速查、自测工具、9 本心理电子书与 16 个常见心理问题指南。": "Yozer Psychology Support offers a step-by-step scale guide with 46 screening scales, self-help apps, 9 ebooks and 16 child and teen psychology FAQs.",
+  "悦泽心理支持,心理量表使用方法,按状态选量表,PHQ-9,GAD-7,自测工具,心理书库,常见心理问题": "Yozer psychology, how to use psychological scales, choose a scale by state, PHQ-9, GAD-7, self-help tools, psychology ebooks, FAQ",
  };
 });
