@@ -218,6 +218,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yozer.cn/happy.html?lang=en"/>
   </url>
   <url>
+    <loc>https://yozer.cn/heartcards.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yozer.cn/heartcards.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yozer.cn/heartcards.html?lang=en"/>
+  </url>
+  <url>
     <loc>https://yozer.cn/jealous.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

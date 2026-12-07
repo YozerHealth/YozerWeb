@@ -982,3 +982,51 @@ footer:has(.footer-inner)>.footer-inner{grid-column:1;grid-row:1;padding-bottom:
 footer:has(.footer-inner)>.pd-cta{grid-column:2;grid-row:1;max-width:none;margin:0;width:auto}
 footer:has(.footer-inner)>.footer-bottom{grid-column:1/-1;grid-row:2}
 @media(max-width:900px){footer:has(.footer-inner){display:block}footer:has(.footer-inner)>.footer-inner{padding-bottom:22px;width:min(var(--wrap),calc(100% - 48px));margin-inline:auto}footer:has(.footer-inner)>.pd-cta{max-width:960px;margin:0 auto 22px;width:min(var(--wrap),calc(100% - 48px))}}
+
+/* HEARTCARDS-CSS — 心晴卡局公益手卡介绍页 */
+.hc-hero{padding:12px 0 8px!important}
+.hc-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.hc-stat{padding:16px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface-2);text-align:center}
+.hc-stat b{display:block;font-size:28px;color:var(--primary);line-height:1.2}
+.hc-stat span{font-size:12px;color:var(--ink2)}
+.hc-section{padding:22px 0}
+.hc-section .sec-head{margin-bottom:18px}
+.hc-sub{margin:18px 0 8px;font-size:15px}
+.hc-struct{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.hc-struct-row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;line-height:1.6}
+.hc-struct-row:last-child{border-bottom:0}
+.hc-struct-k{color:var(--primary);font-weight:700}
+.hc-styles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.hc-style{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface-2)}
+.hc-style img{display:block;width:100%;height:auto}
+.hc-style figcaption{display:flex;flex-direction:column;gap:4px;padding:10px 12px;font-size:12px;line-height:1.5;color:var(--ink2)}
+.hc-style figcaption b{font-size:14px;color:var(--ink)}
+.hc-badge{align-self:flex-start;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:700;background:var(--primary)}
+.hc-chip{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);font-size:12.5px;color:var(--ink)}
+.hc-chip-pos{background:rgba(16,185,129,.1);border-color:rgba(16,185,129,.35)}
+.hc-chip-warn{background:rgba(239,68,68,.1);border-color:rgba(239,68,68,.35)}
+.hc-emo-group{margin-bottom:18px}
+.hc-emo-group h3{font-size:15px;margin:0 0 10px}
+.hc-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hc-note{margin:10px 0 0;font-size:13px;color:var(--ink2);line-height:1.7}
+.hc-samples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hc-sample{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface-2)}
+.hc-sample img{display:block;width:100%;height:auto}
+.hc-games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hc-game-col h3{font-size:15px;margin:0 0 12px}
+.hc-game{padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);margin-bottom:12px}
+.hc-game-head{display:flex;align-items:center;gap:9px}
+.hc-game-head h4{margin:0;font-size:15px}
+.hc-no{width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--primary);color:#fff;font-size:12px;font-weight:700;flex:none}
+.hc-meta{margin-top:8px;font-size:11.5px;color:var(--ink3)}
+.hc-hook{margin:8px 0;font-size:13px;line-height:1.6;color:var(--ink)}
+.hc-game ul{margin:0;padding-left:18px;font-size:12px;line-height:1.7;color:var(--ink2)}
+.hc-score{margin-top:8px;font-size:11.5px;color:var(--primary)}
+.hc-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.hc-panel{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+.hc-panel h3{margin:0 0 10px;font-size:16px}
+.hc-panel ol{margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--ink2)}
+.hc-panel-warn{border-color:rgba(239,68,68,.35)}
+.hc-safety-note{margin:12px 0 0;font-size:12.5px;line-height:1.7;color:var(--ink2)}
+@media(max-width:900px){.hc-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hc-styles{grid-template-columns:repeat(2,minmax(0,1fr))}.hc-samples{grid-template-columns:repeat(2,minmax(0,1fr))}.hc-games,.hc-two{grid-template-columns:1fr}}
+@media(max-width:560px){.hc-styles,.hc-samples{grid-template-columns:1fr}.hc-struct-row{grid-template-columns:72px minmax(0,1fr)}}

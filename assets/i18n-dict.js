@@ -257,5 +257,8 @@
    "在线评测 · 悦泽量表 46 个心理量表在线自测": "Online Assessment · 46 Yozer Psychological Scales",
   "悦泽量表在线评测：46 个心理量表、1047 道题，按个人状态选量表，浏览器本地作答即时出结果；需要私密与长期保存可下载 App。": "Yozer online assessment: 46 psychological scales and 1,047 items. Choose by state, answer locally and get instant results; download the app for privacy and long-term storage.",
   "在线评测,心理量表在线测试,PHQ-9在线测试,GAD-7在线测试,悦泽量表,本地测评": "online psychological assessment, online mental health test, PHQ-9 online, GAD-7 online, Yozer scales, local assessment",
+   "心晴卡局 · 公益手卡与 9 种玩法介绍": "Heart Cards Game · Public-wellbeing Cards and Nine Games",
+  "心晴卡局是一套面向 12–18 岁青少年的公益情绪调适手卡：125 张卡、25 组情绪、5 种回应风格、9 种纯纸质玩法，含样卡、使用建议与安全底线。": "Heart Cards Game is a public-wellbeing emotion-regulation card set for ages 12–18: 125 cards, 25 emotion groups, five response styles and nine paper-only games, with samples, usage tips and safety boundaries.",
+  "心晴卡局,公益手卡,情绪疗愈卡片,125张情绪卡,25组情绪,9种卡牌玩法,青少年情绪调适": "Heart Cards Game, public wellbeing cards, emotion healing cards, 125 emotion cards, 25 emotion groups, nine card games, teen emotion regulation",
  };
 });
